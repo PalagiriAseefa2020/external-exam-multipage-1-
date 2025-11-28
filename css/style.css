@@ -1,0 +1,31 @@
+*{
+    margin: auto;
+    padding: 0;
+    border-radius: 0%;
+}
+body{
+    background-color: aliceblue;
+    font-style: italic;
+    padding: auto;
+
+}
+header{
+    text-align: center;
+    background-color: blue;
+    color: aliceblue;
+    font-size: large;
+}
+section {
+    background-color: white;
+    font-size: large;
+    padding: auto;
+    border-radius: 0%;
+    box-shadow: inset;
+}
+nav{
+    text-align: center;
+}
+footer{
+    text-align: center;
+
+}
